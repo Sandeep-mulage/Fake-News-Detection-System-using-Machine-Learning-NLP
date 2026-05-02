@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+<style>
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#74ebd5,#9face6);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+.box{
+background:white;
+width:650px;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+.real{
+color:green;
+font-size:34px;
+font-weight:bold;
+}
+.fake{
+color:red;
+font-size:34px;
+font-weight:bold;
+}
+a{
+display:inline-block;
+margin-top:20px;
+padding:10px 20px;
+background:#007bff;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h1>Prediction Result</h1>
+
+{% if prediction == "Real News" %}
+<div class="real">✅ Real News</div>
+{% else %}
+<div class="fake">❌ Fake News</div>
+{% endif %}
+
+<p>{{ news }}</p>
+
+<a href="/">Check Another News</a>
+</div>
+
+</body>
+</html>
